@@ -14142,5 +14142,18 @@
     "start_date_local": "2026-11-24T07:14:39Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 33133.4,
+    "elevation_gain": 170.0,
+    "id": "21184990183",
+    "moving_time": 4521.0,
+    "name": "Zwift - Purely Intensional",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-01T05:54:40Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
