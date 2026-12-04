@@ -14155,5 +14155,18 @@
     "start_date_local": "2026-12-01T05:54:40Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 33087.6,
+    "elevation_gain": 294.0,
+    "id": "21230099440",
+    "moving_time": 4513.0,
+    "name": "Zwift - RCC Training Camp Workout #6",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T20:50:25Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
