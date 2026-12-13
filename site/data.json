@@ -9809,6 +9809,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21230099440",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 10,
+      "name": "Zwift - Tempus Fugit in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21317102936",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16869,6 +16878,15 @@
           "distance": 33087.6,
           "elevation_gain": 294.0,
           "moving_time": 4513.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21317102936"
+          ],
+          "count": 1,
+          "distance": 21072.6,
+          "elevation_gain": 32.0,
+          "moving_time": 2338.0
         }
       },
       "Walk": {
@@ -16941,7 +16959,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:17:06.298732+00:00",
+  "generated_at": "2026-12-13T05:44:45.958104+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/22500835",
   "repo": "m-arx/git-sweaty",

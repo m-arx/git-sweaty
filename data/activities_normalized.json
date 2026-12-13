@@ -14168,5 +14168,18 @@
     "start_date_local": "2026-12-04T20:50:25Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 21072.6,
+    "elevation_gain": 32.0,
+    "id": "21317102936",
+    "moving_time": 2338.0,
+    "name": "Zwift - Tempus Fugit in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-12T10:28:06Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
