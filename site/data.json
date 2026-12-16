@@ -9827,6 +9827,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21350424445",
       "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 16,
+      "name": "Afternoon Ride \ud83e\udd76",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21356085685",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16620,12 +16629,13 @@
         },
         "2026-12-15": {
           "activity_ids": [
-            "21350424445"
+            "21350424445",
+            "21356085685"
           ],
-          "count": 1,
-          "distance": 17109.5,
-          "elevation_gain": 112.0,
-          "moving_time": 2477.0
+          "count": 2,
+          "distance": 31358.6,
+          "elevation_gain": 287.0,
+          "moving_time": 5023.0
         }
       },
       "Run": {
@@ -16977,7 +16987,7 @@
       }
     }
   },
-  "generated_at": "2026-12-15T11:44:56.101991+00:00",
+  "generated_at": "2026-12-16T07:13:10.524806+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/22500835",
   "repo": "m-arx/git-sweaty",
