@@ -9845,6 +9845,15 @@
       "type": "Padel",
       "url": "https://www.strava.com/activities/21432727741",
       "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 10,
+      "name": "I tried so hard and got so far but the train disconnecting disturbed meI tried so hard and got so far but the train disconnecting disturbed me",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21461875471",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16935,6 +16944,15 @@
           "distance": 21072.6,
           "elevation_gain": 32.0,
           "moving_time": 2338.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21461875471"
+          ],
+          "count": 1,
+          "distance": 13707.2,
+          "elevation_gain": 112.0,
+          "moving_time": 1808.0
         }
       },
       "Walk": {
@@ -17007,7 +17025,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T20:20:18.257501+00:00",
+  "generated_at": "2026-12-25T20:17:40.863105+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/22500835",
   "repo": "m-arx/git-sweaty",
